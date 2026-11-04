@@ -1,0 +1,33 @@
+{
+  "notices": [
+    {
+      "id": 1,
+      "date": "2026/11/5",
+      "title": "設定とご意見の受付が新しくなりました",
+      "body": "問題の画面の旗のボタンから、問題文や答えの誤りを報告できます。ご意見や不具合は設定から送れます。",
+      "heroIcon": "sparkles",
+      "bullets": [
+        {
+          "icon": "bell.fill",
+          "text": "お知らせ"
+        },
+        {
+          "icon": "envelope.fill",
+          "text": "ご意見・不具合を送る"
+        },
+        {
+          "icon": "star",
+          "text": "レビューを書く"
+        },
+        {
+          "icon": "square.grid.2x2",
+          "text": "i want のアプリ"
+        },
+        {
+          "icon": "flag.fill",
+          "text": "問題の画面の旗のボタンから誤りを報告"
+        }
+      ]
+    }
+  ]
+}
